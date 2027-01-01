@@ -1,1 +1,1 @@
-<img alt="Spider-Man in the black Venom symbiote suit on a rainy rooftop" src="https://github.com/austinvro/austinvro/blob/main/venom.gif?raw=true" width="100%">
+<img alt="Pixel-art room: Venom Spider-Man crawling on a stormy window, commits scrolling on the monitor, a tabby cat asleep on a glass coffee table" src="./room.svg" width="100%">
